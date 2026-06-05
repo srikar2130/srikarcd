@@ -1,0 +1,14 @@
+flex octalorhexa.l
+gcc lex.yy.c -lfl -o new
+./new
+
+
+bison -d cal.y
+flex cal.l
+gcc cal.tab.c lex.yy.c -o cal -lfl
+./cal
+
+
+bison -d calculator.y
+gcc calculator.tab.c -o calculator
+./calculator
